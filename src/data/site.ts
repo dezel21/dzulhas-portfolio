@@ -13,16 +13,16 @@ export const SITE = {
     { key: 'system', label: 'System & Product', category: 'System & Product' }
   ] as { key: TrackKey; label: string; category: ProjectCategory | null }[],
   cvFiles: [
-    { label: 'Software & Application Dev', href: '/cv/CV_Dzulhas_Software_Dev.pdf' },
-    { label: 'Data & Business Analytics', href: '/cv/CV_Dzulhas_Data_Analytics.pdf' },
-    { label: 'System & Business Analyst', href: '/cv/CV_Dzulhas_System_Analyst.pdf' }
+    { label: 'Software & Application Dev', href: '/cv/CV_Dzulhas_Syahara_Muthahari_Software_Dev.pdf' },
+    { label: 'Data & Business Analytics', href: '/cv/CV_Dzulhas_Syahara_Muthahari_Data_Analytics.pdf' },
+    { label: 'System & Business Analyst', href: '/cv/CV_Dzulhas_Syahara_Muthahari_System_Analyst.pdf' }
   ]
 };
 
 // UI strings (PRD §5 / §6.6). Labels below are taken from the PRD wording.
 export const UI = {
   meta: {
-    siteUrl: 'https://dzulhas.vercel.app',
+    siteUrl: 'https://dzulhas-portfolio.vercel.app',
     title: 'Dzulhas Syahara Muthahari — Information Systems Student',
     description: 'Information Systems student at UPNVJ building web apps, data pipelines, and system specifications. Open for a 5–6 month internship from January 2027 in Jakarta.'
   },

@@ -201,11 +201,11 @@ export const PROJECTS: ProjectItem[] = [
     type: 'Course Project',
     status: 'Completed',
     role: 'Data Pipeline & BI Developer',
-    teamSize: 'Team of 5',
+    teamSize: 'Team of 4',
     period: 'May 2026 – Jun 2026',
     summary: 'Dockerized NiFi, HDFS, Dremio, and Power BI lakehouse pipeline and dashboard on regional MBG program data.',
     problem: 'Regional Free Nutritious Meal (MBG) program data was split across static national CSV files and per-regency ministry APIs, requiring automated ingestion, flattening, and SQL modeling before distribution could be analyzed.',
-    contribution: 'In a 5-person Business Intelligence course team, I executed the end-to-end local pipeline: Docker Compose multi-container setup, Hadoop HDFS cluster, Apache NiFi API ingestion flow, Dremio Virtual Datasets, and direct Power BI Desktop integration.',
+    contribution: 'In a 4-person Business Intelligence course team, I executed the end-to-end local pipeline: Docker Compose multi-container setup, Hadoop HDFS cluster, Apache NiFi API ingestion flow, Dremio Virtual Datasets, and direct Power BI Desktop integration.',
     highlights: [
       'Built a local Docker Compose stack running Apache NiFi 2.8.0, Hadoop HDFS (NameNode + 3 DataNodes), and Dremio.',
       'Configured a NiFi flow (GetFile → SplitText → ExtractText → InvokeHTTP → JoltTransformJSON → UpdateAttribute → PutHDFS) to pull 41 Kemendikdasmen regency API endpoints, flatten nested JSON with Jolt wildcards, and write unique timestamp + UUID files to HDFS.',
